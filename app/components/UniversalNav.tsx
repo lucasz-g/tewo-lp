@@ -23,7 +23,7 @@ export default function UniversalNav({ locale }: { locale: Locale }) {
       <nav className="universal-nav__inner" aria-label={text.navigation}>
         <Link href="/" className="universal-nav__brand" aria-label={`TEWO — ${text.home}`}>
           <Image
-            src="/logo-tewo.svg"
+            src="/logo-tewo-red.svg"
             alt="TEWO"
             width={1332}
             height={172}

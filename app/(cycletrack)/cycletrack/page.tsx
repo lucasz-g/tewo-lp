@@ -1,10 +1,9 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import Link from "next/link";
-import ArrowIcon from "../components/ArrowIcon";
-import FoldText from "../components/FoldText";
-import ProductGallery from "../components/ProductGallery";
-import { getLocale } from "../i18n";
+import ArrowIcon from "../../components/ArrowIcon";
+import FoldText from "../../components/FoldText";
+import ProductGallery from "../../components/ProductGallery";
+import { getLocale } from "../../i18n";
 
 const cycletrackImages = [
   "/cycletrack/homepage(1).png",
@@ -20,12 +19,11 @@ const cycletrackProductCode = "PKG-LOT-2026-8841-0001";
 const copy = {
   en: {
     metadata: {
-      title: "CycleTrack | TEWO",
-      description: "Meet CycleTrack, a traceability solution by TEWO.",
+      title: "CycleTrack",
+      description: "Meet CycleTrack, a post-consumer packaging traceability platform.",
     },
     lead: "Trace every cycle. Understand impact. Make better decisions.",
     exploreCycletrack: "Explore CycleTrack",
-    aboutTewo: "About TEWO",
     explore: "Explore",
     opportunity: "The opportunity",
     opportunityTitle: "Packaging is now a",
@@ -59,7 +57,6 @@ const copy = {
     ],
     opportunityIdentity:
       "Each bottle receives a unique digital identity — the foundation of its Digital Product Passport.",
-    askInfo: "Ask for information",
     traceAria: "Unique product identity connected to the traceability network",
     identityCodeLabel: "Unique product code",
     nodes: ["Brand", "Consumer", "Recovery", "Data"],
@@ -132,16 +129,14 @@ const copy = {
     ],
     closingTitle: "The future of premium packaging is circular.",
     closingBody: "Trace the journey. Prove the impact. Build lasting value.",
-    demo: "Request a demo",
   },
   pt: {
     metadata: {
-      title: "CycleTrack | TEWO",
-      description: "Conheça o CycleTrack, a solução de rastreabilidade da TEWO.",
+      title: "CycleTrack",
+      description: "Conheça o CycleTrack, a plataforma de rastreabilidade de embalagens pós-consumo.",
     },
     lead: "Rastreie cada ciclo. Entenda o impacto. Tome decisões melhores.",
     exploreCycletrack: "Explorar CycleTrack",
-    aboutTewo: "Sobre a TEWO",
     explore: "Explore",
     opportunity: "A oportunidade",
     opportunityTitle: "As embalagens agora são um",
@@ -175,7 +170,6 @@ const copy = {
     ],
     opportunityIdentity:
       "Cada garrafa recebe uma identidade digital única — a base do seu Passaporte Digital do Produto.",
-    askInfo: "Solicitar informações",
     traceAria: "Identidade única do produto conectada à rede de rastreabilidade",
     identityCodeLabel: "Código único do produto",
     nodes: ["Marca", "Consumidor", "Recuperação", "Dados"],
@@ -248,16 +242,14 @@ const copy = {
     ],
     closingTitle: "O futuro das embalagens premium é circular.",
     closingBody: "Rastreie a jornada. Comprove o impacto. Construa valor duradouro.",
-    demo: "Solicitar demonstração",
   },
   es: {
     metadata: {
-      title: "CycleTrack | TEWO",
-      description: "Conoce CycleTrack, la solución de trazabilidad de TEWO.",
+      title: "CycleTrack",
+      description: "Conoce CycleTrack, la plataforma de trazabilidad de envases posconsumo.",
     },
     lead: "Rastrea cada ciclo. Comprende el impacto. Toma mejores decisiones.",
     exploreCycletrack: "Explorar CycleTrack",
-    aboutTewo: "Sobre TEWO",
     explore: "Explorar",
     opportunity: "La oportunidad",
     opportunityTitle: "Los envases son ahora un",
@@ -291,7 +283,6 @@ const copy = {
     ],
     opportunityIdentity:
       "Cada botella recibe una identidad digital única — la base de su Pasaporte Digital de Producto.",
-    askInfo: "Solicitar información",
     traceAria: "Identidad única del producto conectada a la red de trazabilidad",
     identityCodeLabel: "Código único del producto",
     nodes: ["Marca", "Consumidor", "Recuperación", "Datos"],
@@ -364,16 +355,14 @@ const copy = {
     ],
     closingTitle: "El futuro de los envases premium es circular.",
     closingBody: "Rastrea el recorrido. Demuestra el impacto. Construye valor duradero.",
-    demo: "Solicitar una demo",
   },
   fr: {
     metadata: {
-      title: "CycleTrack | TEWO",
-      description: "Découvrez CycleTrack, la solution de traçabilité de TEWO.",
+      title: "CycleTrack",
+      description: "Découvrez CycleTrack, la plateforme de traçabilité des emballages post-consommation.",
     },
     lead: "Suivez chaque cycle. Mesurez l’impact. Prenez de meilleures décisions.",
     exploreCycletrack: "Explorer CycleTrack",
-    aboutTewo: "À propos de TEWO",
     explore: "Explorer",
     opportunity: "L’opportunité",
     opportunityTitle: "L’emballage est désormais un",
@@ -407,7 +396,6 @@ const copy = {
     ],
     opportunityIdentity:
       "Chaque bouteille reçoit une identité numérique unique — la base de son passeport numérique de produit.",
-    askInfo: "Demander des informations",
     traceAria: "Identité unique du produit reliée au réseau de traçabilité",
     identityCodeLabel: "Code produit unique",
     nodes: ["Marque", "Consommateur", "Collecte", "Données"],
@@ -480,7 +468,6 @@ const copy = {
     ],
     closingTitle: "L’avenir des emballages premium est circulaire.",
     closingBody: "Suivez le parcours. Prouvez l’impact. Créez une valeur durable.",
-    demo: "Demander une démo",
   },
 } as const;
 
@@ -526,9 +513,6 @@ export default async function Cycletrack() {
             {text.exploreCycletrack}
             <ArrowIcon direction="down-right" />
           </a>
-          <Link className="cycletrack-button cycletrack-button--ghost" href="/">
-            {text.aboutTewo}
-          </Link>
         </div>
 
         <div className="cycletrack-orbit" aria-hidden="true">
@@ -608,10 +592,6 @@ export default async function Cycletrack() {
           <strong className="cycletrack-opportunity__outcome">
             {text.opportunityOutcome}
           </strong>
-
-          <Link href="/contact" className="cycletrack-text-link">
-            {text.askInfo} <ArrowIcon />
-          </Link>
         </div>
       </section>
 
@@ -773,9 +753,6 @@ export default async function Cycletrack() {
         <span>CycleTrack</span>
         <h2>{text.closingTitle}</h2>
         <p>{text.closingBody}</p>
-        <Link href="/contact">
-          {text.demo} <ArrowIcon />
-        </Link>
       </section>
     </main>
   );

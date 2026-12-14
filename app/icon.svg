@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
   <defs>
     <radialGradient id="background" cx="50%" cy="46%" r="72%">
-      <stop offset="0" stop-color="#073746"/>
-      <stop offset="0.62" stop-color="#041f2c"/>
-      <stop offset="1" stop-color="#02131d"/>
+      <stop offset="0" stop-color="#e8303e"/>
+      <stop offset="0.62" stop-color="#da1f2e"/>
+      <stop offset="1" stop-color="#a8121f"/>
     </radialGradient>
-    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#88edf0"/>
-      <stop offset="1" stop-color="#4fc9d1"/>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#f3f3f3"/>
     </linearGradient>
     <filter id="soft-glow" x="-30%" y="-30%" width="160%" height="160%">
       <feGaussianBlur stdDeviation="7" result="blur"/>
@@ -20,7 +20,7 @@
 
   <rect x="8" y="8" width="496" height="496" rx="104" fill="url(#background)"/>
 
-  <g fill="#f4f8f9">
+  <g fill="#ffffff">
     <path d="M76 130h142v18H76zM137 164h20v78h-20z"/>
     <path d="M286 130h146v18H286zM286 181h146v18H286zM286 224h146v18H286z"/>
   </g>
@@ -28,7 +28,7 @@
   <path
     d="M77 309l51 91 48-91 49 91 51-91"
     fill="none"
-    stroke="#f4f8f9"
+    stroke="#ffffff"
     stroke-width="19"
     stroke-linecap="square"
     stroke-linejoin="round"
@@ -41,7 +41,7 @@
     height="82"
     rx="20"
     fill="none"
-    stroke="url(#cyan)"
+    stroke="url(#accent)"
     stroke-width="19"
     filter="url(#soft-glow)"
   />

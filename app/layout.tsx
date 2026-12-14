@@ -1,7 +1,5 @@
 import type { Metadata } from "next";
 import { Jost, Outfit, Syne } from "next/font/google";
-import Footer from "./components/Footer";
-import UniversalNav from "./components/UniversalNav";
 import { getLocale } from "./i18n";
 import "./globals.css";
 
@@ -27,20 +25,20 @@ const outfit = Outfit({
 
 const metadataCopy = {
   en: {
-    title: "TEWO | Technology and AI Solutions",
-    description: "TEWO builds digital products and technology solutions powered by AI.",
+    title: "TEWO | Technology, Data and AI Consulting",
+    description: "TEWO helps small and mid-sized companies get more out of their systems with ERP extensions, integrations, automation, dashboards and applied AI.",
   },
   pt: {
-    title: "TEWO | Soluções de tecnologia e IA",
-    description: "A TEWO cria produtos digitais e soluções tecnológicas com inteligência artificial.",
+    title: "TEWO | Consultoria em tecnologia, dados e IA",
+    description: "A TEWO ajuda pequenas e médias empresas a extrair mais dos seus sistemas com extensões de ERP, integrações, automações, dashboards e IA aplicada.",
   },
   es: {
-    title: "TEWO | Soluciones de tecnología e IA",
-    description: "TEWO crea productos digitales y soluciones tecnológicas con inteligencia artificial.",
+    title: "TEWO | Consultoría en tecnología, datos e IA",
+    description: "TEWO ayuda a pequeñas y medianas empresas a sacar más partido de sus sistemas con extensiones de ERP, integraciones, automatizaciones, dashboards e IA aplicada.",
   },
   fr: {
-    title: "TEWO | Solutions technologiques et IA",
-    description: "TEWO conçoit des produits numériques et des solutions technologiques propulsés par l’IA.",
+    title: "TEWO | Conseil en technologie, données et IA",
+    description: "TEWO aide les petites et moyennes entreprises à tirer le meilleur de leurs systèmes : extensions ERP, intégrations, automatisations, tableaux de bord et IA appliquée.",
   },
 } as const;
 
@@ -63,9 +61,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
       className={`${syne.variable} ${jost.variable} ${outfit.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
-        <UniversalNav locale={locale} />
         {children}
-        <Footer locale={locale} />
       </body>
     </html>
   );
