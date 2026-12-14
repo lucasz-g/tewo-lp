@@ -30,25 +30,25 @@ const copy = {
         layer: "Diagnosis",
         name: "Consulting",
         description:
-          "We map your processes, systems and data to prioritize what brings the most return.",
+          "Discovery workshops and process mapping to find where data and AI bring the most return.",
         capabilities: [
-          "Process mapping",
-          "Systems and data assessment",
+          "BPMN process mapping",
+          "AI discovery workshops",
+          "Requirements and solution design",
           "Data and AI roadmap",
-          "Project follow-up",
         ],
       },
       {
         number: "02",
-        layer: "Extension & customization",
+        layer: "Extensions & integrations",
         name: "ERP",
         description:
-          "We adapt your ERP to your operation — without replacing the system you already use.",
+          "We extend your ERP with integrations, reports and automation — without replacing the system you already use.",
         capabilities: [
-          "Custom screens and workflows",
-          "Tailored reports and fields",
-          "Business rules",
-          "Extensions and add-ons",
+          "ERP integration via REST APIs",
+          "SQL reports and queries (incl. Oracle)",
+          "Extensions connected to the ERP",
+          "Automated routines around the ERP",
         ],
       },
       {
@@ -56,12 +56,12 @@ const copy = {
         layer: "Connectivity",
         name: "Integrations",
         description:
-          "We connect ERP, CRM, e-commerce, spreadsheets and other platforms so data flows without rework.",
+          "We connect ERP, Microsoft 365 and other platforms through APIs and data pipelines, so information flows without rework.",
         capabilities: [
-          "API integrations",
-          "Data synchronization",
+          "REST APIs and Python services",
           "ETL pipelines",
-          "Integration monitoring",
+          "Microsoft Fabric and Azure",
+          "Microsoft Teams integration",
         ],
       },
       {
@@ -69,12 +69,12 @@ const copy = {
         layer: "Efficiency",
         name: "Automation",
         description:
-          "We remove manual, repetitive tasks with automated flows your team can trust.",
+          "Event-driven flows that remove manual, repetitive tasks.",
         capabilities: [
-          "Routine automation",
+          "Power Automate and Microsoft Forms",
           "Approval workflows",
+          "SMS and WhatsApp alerts",
           "Automatic reports",
-          "Alerts and notifications",
         ],
       },
       {
@@ -82,12 +82,12 @@ const copy = {
         layer: "Visibility",
         name: "Data & BI",
         description:
-          "Dashboards and indicators that show how the business is doing, in real time.",
+          "Interactive dashboards, data analysis and machine learning models to support decisions.",
         capabilities: [
-          "Management dashboards",
-          "KPIs and goals",
-          "Data modeling",
-          "Data science and forecasting",
+          "Interactive dashboards",
+          "Exploratory data analysis",
+          "Machine learning models",
+          "Operational KPIs",
         ],
       },
       {
@@ -95,12 +95,12 @@ const copy = {
         layer: "Intelligence",
         name: "Applied AI",
         description:
-          "AI agents that read your documents and data and answer in plain language.",
+          "AI agents connected to your systems that search documents, query data and act on tickets — right inside Microsoft Teams.",
         capabilities: [
-          "RAG agents over internal documents",
-          "Analytical agents for data questions",
-          "MCP servers connecting AI to your systems",
-          "Internal assistants for teams",
+          "RAG assistants over internal documents",
+          "Analytical agents and natural-language search",
+          "MCP servers and tool calling",
+          "Azure OpenAI agents in Microsoft Teams",
         ],
       },
     ],
@@ -136,25 +136,25 @@ const copy = {
         layer: "Diagnóstico",
         name: "Consultoria",
         description:
-          "Mapeamos processos, sistemas e dados para priorizar o que gera mais retorno.",
+          "Workshops de descoberta e mapeamento de processos para encontrar onde dados e IA geram mais retorno.",
         capabilities: [
-          "Mapeamento de processos",
-          "Avaliação de sistemas e dados",
+          "Mapeamento de processos (BPMN)",
+          "Workshops de descoberta de IA",
+          "Levantamento de requisitos e arquitetura",
           "Roadmap de dados e IA",
-          "Acompanhamento de projetos",
         ],
       },
       {
         number: "02",
-        layer: "Extensão e customização",
+        layer: "Extensões e integrações",
         name: "ERP",
         description:
-          "Adaptamos o ERP à sua operação — sem trocar o sistema que você já usa.",
+          "Estendemos o ERP com integrações, relatórios e automações — sem trocar o sistema que você já usa.",
         capabilities: [
-          "Customização de telas e fluxos",
-          "Relatórios e campos específicos",
-          "Regras de negócio",
-          "Extensões e add-ons",
+          "Integração do ERP via APIs REST",
+          "Relatórios e consultas SQL (incl. Oracle)",
+          "Extensões conectadas ao ERP",
+          "Rotinas automatizadas em torno do ERP",
         ],
       },
       {
@@ -162,12 +162,12 @@ const copy = {
         layer: "Conectividade",
         name: "Integrações",
         description:
-          "Conectamos ERP, CRM, e-commerce, planilhas e outras plataformas para os dados fluírem sem retrabalho.",
+          "Conectamos ERP, Microsoft 365 e outras plataformas com APIs e pipelines de dados, para a informação fluir sem retrabalho.",
         capabilities: [
-          "Integrações via API",
-          "Sincronização de dados",
+          "APIs REST e serviços em Python",
           "Pipelines ETL",
-          "Monitoramento de integrações",
+          "Microsoft Fabric e Azure",
+          "Integração com Microsoft Teams",
         ],
       },
       {
@@ -175,12 +175,12 @@ const copy = {
         layer: "Eficiência",
         name: "Automações",
         description:
-          "Eliminamos tarefas manuais e repetitivas com fluxos automáticos e confiáveis.",
+          "Fluxos orientados a eventos que eliminam tarefas manuais e repetitivas.",
         capabilities: [
-          "Automação de rotinas",
+          "Power Automate e Microsoft Forms",
           "Fluxos de aprovação",
+          "Alertas por SMS e WhatsApp",
           "Relatórios automáticos",
-          "Alertas e notificações",
         ],
       },
       {
@@ -188,12 +188,12 @@ const copy = {
         layer: "Visibilidade",
         name: "Dados & BI",
         description:
-          "Dashboards e indicadores que mostram como o negócio está, em tempo real.",
+          "Dashboards interativos, análise de dados e modelos de machine learning para apoiar decisões.",
         capabilities: [
-          "Dashboards gerenciais",
-          "KPIs e metas",
-          "Modelagem de dados",
-          "Data science e previsões",
+          "Dashboards interativos",
+          "Análise exploratória de dados",
+          "Modelos de machine learning",
+          "KPIs operacionais",
         ],
       },
       {
@@ -201,12 +201,12 @@ const copy = {
         layer: "Inteligência",
         name: "IA aplicada",
         description:
-          "Agentes de IA que consultam seus documentos e dados e respondem em linguagem natural.",
+          "Agentes de IA conectados aos seus sistemas, que buscam documentos, consultam dados e atuam em chamados — direto no Microsoft Teams.",
         capabilities: [
-          "Agentes com RAG sobre documentos internos",
-          "Agentes analíticos para perguntas sobre dados",
-          "Servidores MCP conectando a IA aos seus sistemas",
-          "Assistentes internos para equipes",
+          "Assistentes com RAG sobre documentos internos",
+          "Agentes analíticos e busca em linguagem natural",
+          "Servidores MCP e tool calling",
+          "Agentes Azure OpenAI no Microsoft Teams",
         ],
       },
     ],
@@ -242,25 +242,25 @@ const copy = {
         layer: "Diagnóstico",
         name: "Consultoría",
         description:
-          "Mapeamos procesos, sistemas y datos para priorizar lo que genera más retorno.",
+          "Talleres de descubrimiento y mapeo de procesos para encontrar dónde los datos y la IA generan más retorno.",
         capabilities: [
-          "Mapeo de procesos",
-          "Evaluación de sistemas y datos",
+          "Mapeo de procesos (BPMN)",
+          "Talleres de descubrimiento de IA",
+          "Requisitos y arquitectura",
           "Hoja de ruta de datos e IA",
-          "Seguimiento de proyectos",
         ],
       },
       {
         number: "02",
-        layer: "Extensión y personalización",
+        layer: "Extensiones e integraciones",
         name: "ERP",
         description:
-          "Adaptamos el ERP a tu operación, sin cambiar el sistema que ya utilizas.",
+          "Ampliamos el ERP con integraciones, informes y automatizaciones, sin cambiar el sistema que ya utilizas.",
         capabilities: [
-          "Pantallas y flujos personalizados",
-          "Informes y campos específicos",
-          "Reglas de negocio",
-          "Extensiones y add-ons",
+          "Integración del ERP vía APIs REST",
+          "Informes y consultas SQL (incl. Oracle)",
+          "Extensiones conectadas al ERP",
+          "Rutinas automatizadas alrededor del ERP",
         ],
       },
       {
@@ -268,12 +268,12 @@ const copy = {
         layer: "Conectividad",
         name: "Integraciones",
         description:
-          "Conectamos ERP, CRM, e-commerce, hojas de cálculo y otras plataformas para que los datos fluyan sin retrabajo.",
+          "Conectamos ERP, Microsoft 365 y otras plataformas con APIs y pipelines de datos, para que la información fluya sin retrabajo.",
         capabilities: [
-          "Integraciones vía API",
-          "Sincronización de datos",
+          "APIs REST y servicios en Python",
           "Pipelines ETL",
-          "Monitorización de integraciones",
+          "Microsoft Fabric y Azure",
+          "Integración con Microsoft Teams",
         ],
       },
       {
@@ -281,12 +281,12 @@ const copy = {
         layer: "Eficiencia",
         name: "Automatizaciones",
         description:
-          "Eliminamos tareas manuales y repetitivas con flujos automáticos y fiables.",
+          "Flujos orientados a eventos que eliminan tareas manuales y repetitivas.",
         capabilities: [
-          "Automatización de rutinas",
+          "Power Automate y Microsoft Forms",
           "Flujos de aprobación",
+          "Alertas por SMS y WhatsApp",
           "Informes automáticos",
-          "Alertas y notificaciones",
         ],
       },
       {
@@ -294,12 +294,12 @@ const copy = {
         layer: "Visibilidad",
         name: "Datos & BI",
         description:
-          "Dashboards e indicadores que muestran cómo va el negocio, en tiempo real.",
+          "Dashboards interactivos, análisis de datos y modelos de machine learning para apoyar decisiones.",
         capabilities: [
-          "Dashboards de gestión",
-          "KPIs y objetivos",
-          "Modelado de datos",
-          "Data science y previsiones",
+          "Dashboards interactivos",
+          "Análisis exploratorio de datos",
+          "Modelos de machine learning",
+          "KPIs operativos",
         ],
       },
       {
@@ -307,12 +307,12 @@ const copy = {
         layer: "Inteligencia",
         name: "IA aplicada",
         description:
-          "Agentes de IA que consultan tus documentos y datos y responden en lenguaje natural.",
+          "Agentes de IA conectados a tus sistemas que buscan documentos, consultan datos y gestionan tickets, directamente en Microsoft Teams.",
         capabilities: [
-          "Agentes con RAG sobre documentos internos",
-          "Agentes analíticos para preguntas sobre datos",
-          "Servidores MCP que conectan la IA a tus sistemas",
-          "Asistentes internos para equipos",
+          "Asistentes con RAG sobre documentos internos",
+          "Agentes analíticos y búsqueda en lenguaje natural",
+          "Servidores MCP y tool calling",
+          "Agentes Azure OpenAI en Microsoft Teams",
         ],
       },
     ],
@@ -348,25 +348,25 @@ const copy = {
         layer: "Diagnostic",
         name: "Conseil",
         description:
-          "Nous cartographions processus, systèmes et données pour prioriser ce qui rapporte le plus.",
+          "Ateliers de découverte et cartographie des processus pour identifier où les données et l’IA rapportent le plus.",
         capabilities: [
-          "Cartographie des processus",
-          "Évaluation des systèmes et des données",
+          "Cartographie des processus (BPMN)",
+          "Ateliers de découverte IA",
+          "Besoins et architecture",
           "Feuille de route données et IA",
-          "Suivi de projets",
         ],
       },
       {
         number: "02",
-        layer: "Extension et personnalisation",
+        layer: "Extensions et intégrations",
         name: "ERP",
         description:
-          "Nous adaptons l’ERP à votre activité, sans remplacer le système que vous utilisez déjà.",
+          "Nous étendons l’ERP avec des intégrations, des rapports et des automatisations, sans remplacer le système que vous utilisez déjà.",
         capabilities: [
-          "Écrans et flux personnalisés",
-          "Rapports et champs spécifiques",
-          "Règles métier",
-          "Extensions et add-ons",
+          "Intégration de l’ERP par API REST",
+          "Rapports et requêtes SQL (dont Oracle)",
+          "Extensions connectées à l’ERP",
+          "Routines automatisées autour de l’ERP",
         ],
       },
       {
@@ -374,12 +374,12 @@ const copy = {
         layer: "Connectivité",
         name: "Intégrations",
         description:
-          "Nous connectons ERP, CRM, e-commerce, tableurs et autres plateformes pour que les données circulent sans ressaisie.",
+          "Nous connectons ERP, Microsoft 365 et autres plateformes via des API et des pipelines de données, pour que l’information circule sans ressaisie.",
         capabilities: [
-          "Intégrations par API",
-          "Synchronisation des données",
+          "API REST et services Python",
           "Pipelines ETL",
-          "Supervision des intégrations",
+          "Microsoft Fabric et Azure",
+          "Intégration Microsoft Teams",
         ],
       },
       {
@@ -387,12 +387,12 @@ const copy = {
         layer: "Efficacité",
         name: "Automatisations",
         description:
-          "Nous supprimons les tâches manuelles et répétitives grâce à des flux automatiques fiables.",
+          "Des flux pilotés par les événements qui suppriment les tâches manuelles et répétitives.",
         capabilities: [
-          "Automatisation des routines",
+          "Power Automate et Microsoft Forms",
           "Circuits de validation",
+          "Alertes SMS et WhatsApp",
           "Rapports automatiques",
-          "Alertes et notifications",
         ],
       },
       {
@@ -400,12 +400,12 @@ const copy = {
         layer: "Visibilité",
         name: "Données & BI",
         description:
-          "Des tableaux de bord et indicateurs qui montrent l’état de l’activité, en temps réel.",
+          "Tableaux de bord interactifs, analyse de données et modèles de machine learning pour éclairer les décisions.",
         capabilities: [
-          "Tableaux de bord de pilotage",
-          "KPI et objectifs",
-          "Modélisation des données",
-          "Data science et prévisions",
+          "Tableaux de bord interactifs",
+          "Analyse exploratoire des données",
+          "Modèles de machine learning",
+          "KPI opérationnels",
         ],
       },
       {
@@ -413,12 +413,12 @@ const copy = {
         layer: "Intelligence",
         name: "IA appliquée",
         description:
-          "Des agents IA qui consultent vos documents et données et répondent en langage naturel.",
+          "Des agents IA connectés à vos systèmes qui recherchent des documents, interrogent les données et traitent les tickets, directement dans Microsoft Teams.",
         capabilities: [
-          "Agents RAG sur vos documents internes",
-          "Agents analytiques pour interroger vos données",
-          "Serveurs MCP reliant l’IA à vos systèmes",
-          "Assistants internes pour les équipes",
+          "Assistants RAG sur vos documents internes",
+          "Agents analytiques et recherche en langage naturel",
+          "Serveurs MCP et tool calling",
+          "Agents Azure OpenAI dans Microsoft Teams",
         ],
       },
     ],
