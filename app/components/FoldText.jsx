@@ -90,9 +90,19 @@ const FoldText = ({
       });
     }
 
-    return Array.from(text).map((char, index) => {
-      if (char === '\n') return <br key={`br-${index}`} />;
-      return renderSegment(char === ' ' ? '\u00A0' : char, `segment-char-${index}`);
+    let charIndex = 0;
+    return text.split(/(\s+)/).flatMap((part, partIndex) => {
+      if (!part) return [];
+      if (/^\s+$/.test(part)) {
+        charIndex += part.length;
+        if (part.includes('\n')) return <br key={`br-${partIndex}`} />;
+        return ' ';
+      }
+      return (
+        <span className="fold-text-word" key={`word-${partIndex}`}>
+          {Array.from(part).map((char) => renderSegment(char, `segment-char-${charIndex++}`))}
+        </span>
+      );
     });
   }, [text, splitBy, hinge, hingeConfig.origin, safePerspective]);
 

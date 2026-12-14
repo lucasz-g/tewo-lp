@@ -89,6 +89,7 @@ html {
 
 .universal-nav__brand {
   display: flex;
+  flex-shrink: 0;
   align-items: center;
 }
 
@@ -148,6 +149,35 @@ html {
   background: var(--black);
   color: #ffffff;
   transition: border-color 180ms ease, background-color 180ms ease;
+}
+
+.universal-nav__links .universal-nav__cta {
+  white-space: nowrap;
+}
+
+@media (max-width: 700px) {
+  .universal-nav__inner {
+    width: calc(100% - 2.2rem);
+    height: 4.25rem;
+  }
+
+  .universal-nav__brand img {
+    width: 5.5rem;
+  }
+
+  .universal-nav__links {
+    gap: 0.9rem;
+  }
+
+  .universal-nav__links > a:not(.universal-nav__cta) {
+    display: none;
+  }
+
+  .universal-nav__links .universal-nav__cta {
+    min-height: 2.25rem;
+    padding: 0 0.9rem;
+    font-size: 0.74rem;
+  }
 }
 
 .universal-nav__links .universal-nav__cta::after {

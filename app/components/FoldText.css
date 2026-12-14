@@ -90,3 +90,8 @@
     opacity: 0 !important;
   }
 }
+
+.fold-text-word {
+  display: inline-block;
+  white-space: nowrap;
+}
